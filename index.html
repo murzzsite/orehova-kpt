@@ -103,13 +103,15 @@
       <p class="hero__note">Сессия 1 час · 3 000 ₽ · <a href="https://t.me/OrehovaVikabot" target="_blank" rel="noopener">или начните с гайда в боте</a></p>
     </div>
     <figure class="orbit" id="orbit">
-      <svg viewBox="0 0 400 400" role="img" aria-label="Монограмма В. Вокруг неё по кругу движутся три точки, связанные линиями: мысль, чувство, действие.">
+      <svg viewBox="0 0 400 400" role="img" aria-label="Виктория, психолог КПТ. Вокруг фотографии по кругу движутся три точки, связанные линиями: мысль, чувство, действие.">
         <defs><radialGradient id="og" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#DCE9F1" stop-opacity="1"/><stop offset="1" stop-color="#DCE9F1" stop-opacity="0"/></radialGradient></defs>
         <circle cx="200" cy="200" r="196" fill="url(#og)"/>
         <circle class="orbit__ring" cx="200" cy="200" r="150" fill="none"/>
         <circle class="orbit__ring orbit__ring--b" cx="200" cy="200" r="104" fill="none"/>
         <path id="orbitTri" class="orbit__tri" fill="none" stroke-linejoin="round"/>
-        <text class="orbit__mono" x="200" y="244" text-anchor="middle">В</text>
+        <clipPath id="ph"><circle cx="200" cy="200" r="92"/></clipPath>
+        <image href="assets/photo.jpg" x="108" y="72" width="184" height="327" clip-path="url(#ph)" preserveAspectRatio="xMidYMid slice"><title>Виктория, психолог КПТ</title></image>
+        <circle cx="200" cy="200" r="92" fill="none" stroke="#fff" stroke-width="3"/>
         <g id="beads"></g>
       </svg>
       <figcaption>Мысль, чувство, действие: три точки одной цепочки</figcaption>
@@ -228,11 +230,11 @@
 
 <section class="sec about" id="about" aria-labelledby="aboutH">
   <div class="wrap about__grid">
-    <div class="about__mono" data-reveal aria-hidden="true"><span>В</span></div>
+    <div class="about__photo" data-reveal><img src="assets/photo.jpg" alt="Виктория, психолог КПТ" width="720" height="1280" loading="lazy" decoding="async"></div>
     <div data-reveal data-reveal-delay="100">
       <span class="eyebrow">Обо мне</span>
       <h2 id="aboutH">Виктория, КПТ-психолог</h2>
-      <p class="lead">Работаю онлайн с отношениями и с тем, что хочется изменить в себе: реакциями, поведением, эмоциями. Консультирую из любого города.</p>
+      <p class="lead">Работаю онлайн с проблемами в отношениях и с тем, что хочется изменить в себе: реакциями, поведением, эмоциями. Консультирую из любого города.</p>
       <h3 class="about__h">Образование и обучение</h3>
       <ul class="edu">
         <li><b>2023</b><span>Психологическое консультирование</span></li>
@@ -262,11 +264,11 @@
       <h2>Коротко о главном</h2>
     </div>
     <div class="faq__list" data-reveal>
-      <details><summary>Как проходит консультация?</summary><p>Онлайн, длится один час. Берём вашу ситуацию и разбираем её по шагам: что произошло, о чём подумали, что почувствовали, что сделали. Как удобнее подключиться, договоримся при записи.</p></details>
+      <details><summary>Как проходит консультация?</summary><p>Онлайн, длится один час. Берём вашу ситуацию и разбираем её по шагам: что произошло, чего хочется в этой ситуации, что мешает это получить, как прийти к желаемому результату. Как удобнее подключиться, договоримся при записи.</p></details>
       <details><summary>Я не знаю, как сформулировать запрос</summary><p>Это нормально. Достаточно описать ситуацию в паре предложений, остальное разберём вместе.</p></details>
       <details><summary>Я живу не в вашем городе. Это важно?</summary><p>Нет. Я работаю только онлайн, город не имеет значения.</p></details>
-      <details><summary>Консультация заменяет врача?</summary><p>Нет. Если вас беспокоят симптомы, которым нужна медицинская помощь, начните с врача. Консультация психолога про другое: мысли, чувства, реакции и отношения.</p></details>
-      <details><summary>Можно сначала попробовать?</summary><p>Можно начать с мини-теста выше или с гайда в боте <a href="https://t.me/OrehovaVikabot" target="_blank" rel="noopener">@OrehovaVikabot</a>, а потом решить, нужна ли консультация.</p></details>
+      <details><summary>Консультация заменяет врача?</summary><p>Нет. Если вас беспокоят симптомы, по которым нужна медицинская помощь, начните с врача. Или запишитесь на бесплатную 30-минутную консультацию.</p></details>
+      <details><summary>Можно сначала попробовать?</summary><p>Можно начать с мини-теста выше или с гайда в боте <a href="https://t.me/OrehovaVikabot" target="_blank" rel="noopener">@OrehovaVikabot</a>. Или бесплатной 30-минутной консультации. А потом решите, нужна ли платная.</p></details>
     </div>
   </div>
 </section>

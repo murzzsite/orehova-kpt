@@ -243,3 +243,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 @media (prefers-reduced-motion:reduce){
   .ticker__t{animation:none}
 }
+
+.about__photo{max-width:380px;width:100%;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:var(--mist);box-shadow:0 30px 70px -40px rgba(21,35,46,.45)}
+.about__photo img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;display:block}
+@media (max-width:900px){.about__photo{max-width:300px;margin-inline:auto}}
