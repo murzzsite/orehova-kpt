@@ -66,7 +66,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400..700&family=Onest:wght@300..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="motion.css">
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=1612">
 <script src="motion.js" defer></script>
 <script src="script.js" defer></script>
 </head>
@@ -80,7 +80,7 @@
   </a>
   <nav class="nav" aria-label="Разделы">
     <a href="#topics" data-roll>С чем работаю</a>
-    <a href="#chain" data-roll>Как это устроено</a>
+    <a href="#chains" data-roll>Как это устроено</a>
     <a href="#test" data-roll>Мини-тест</a>
     <a href="#about" data-roll>Обо мне</a>
     <a href="#price" data-roll>Стоимость</a>
@@ -167,32 +167,18 @@
   </div>
 </section>
 
-<section class="chain" id="chain" aria-labelledby="chainH">
-  <div class="chain__pin">
-    <div class="wrap">
-      <div class="chain__head">
-        <div>
-          <span class="eyebrow" data-scramble>Как это устроено в КПТ</span>
-          <h2 id="chainH">Одна ситуация, две разные цепочки</h2>
-        </div>
-        <div class="chain__steps" id="chainSteps" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-      </div>
-      <div class="caps" id="caps">
-        <div class="cap on" data-cap="0"><b>Сначала посмотрим, как цепочка устроена обычно.</b><span>Ситуация запускает мысль, мысль окрашивает чувство, чувство подсказывает действие. Всё это проходит за секунды и почти незаметно.</span></div>
-        <div class="cap" data-cap="1"><b>Остановимся на мысли.</b><span>В КПТ её не принимают на веру, а проверяют вопросами:</span><ul><li>Что я знаю точно, а что додумываю?</li><li>Какие ещё есть объяснения?</li><li>Какой совет подошёл бы близкому человеку в такой ситуации?</li></ul></div>
-        <div class="cap" data-cap="2"><b>Другая мысль тянет за собой остальное.</b><span>Меняется чувство, а за ним и то, что хочется сделать. Не потому, что нужно «думать позитивно», а потому, что мысль стала точнее.</span></div>
-        <div class="cap" data-cap="3"><b>Ситуация та же. Цепочка другая.</b><span>Это учебный пример, не обещание результата: у каждого человека своя цепочка. На консультации разбираем вашу.</span><a class="btn btn--sm" href="#form" data-magnetic>Разобрать свою ситуацию</a></div>
-      </div>
-      <div class="stage" id="stage">
-        <svg class="stage__svg" id="stageSvg" aria-hidden="true"><g id="segs"></g><circle id="lens" class="lens" r="26"/></svg>
-        <ol class="stations" id="stations">
-          <li class="st" data-i="0"><span class="st__k">Ситуация</span><span class="st__dot"></span><p class="st__t"><span class="a">Близкий человек вечером отвечает коротко и уходит в телефон</span></p></li>
-          <li class="st" data-i="1"><span class="st__k">Мысль</span><span class="st__dot"></span><p class="st__t"><span class="a">«Он мной недоволен»</span><span class="b">«Возможно, он устал. Я могу спросить»</span></p></li>
-          <li class="st" data-i="2"><span class="st__k">Чувство</span><span class="st__dot"></span><p class="st__t"><span class="a">Тревога, обида</span><span class="b">Спокойнее, появляется интерес</span></p></li>
-          <li class="st" data-i="3"><span class="st__k">Действие</span><span class="st__dot"></span><p class="st__t"><span class="a">Замолкаю или начинаю упрекать</span><span class="b">Спрашиваю: «Как прошёл твой день?»</span></p></li>
-        </ol>
-      </div>
+<section class="sec two" id="chains" aria-labelledby="chainH">
+  <div class="wrap">
+    <div class="sec__head" data-reveal>
+      <span class="eyebrow">Как это устроено в КПТ</span>
+      <h2 id="chainH">Одна ситуация, две разные реакции</h2>
+      <p>Например, близкий человек вечером отвечает коротко и уходит в телефон. Дальше всё зависит от того, какая мысль пришла первой.</p>
     </div>
+    <div class="two__grid" data-reveal>
+      <div class="two__col"><h3>Как часто бывает</h3><dl><dt>Мысль</dt><dd>«Он мной недоволен»</dd><dt>Чувство</dt><dd>Тревога, обида</dd><dt>Что делаю</dt><dd>Замолкаю или начинаю упрекать</dd></dl></div>
+      <div class="two__col two__col--b"><h3>Как может быть</h3><dl><dt>Мысль</dt><dd>«Возможно, он устал. Я могу спросить»</dd><dt>Чувство</dt><dd>Спокойнее, появляется интерес</dd><dt>Что делаю</dt><dd>Спрашиваю: «Как прошёл твой день?»</dd></dl></div>
+    </div>
+    <p class="two__note" data-reveal>На консультации мы находим такую мысль в вашей ситуации и проверяем, насколько она точна. Это учебный пример, не обещание результата. <a href="#form">Разобрать свою ситуацию</a></p>
   </div>
 </section>
 
@@ -228,10 +214,10 @@
   <div class="wrap how__grid">
     <div data-reveal>
       <span class="eyebrow">Как проходит</span>
-      <h2 id="howH">От заявки до первой консультации</h2>
+      <h2 id="howH">Начинаем с бесплатных 30 минут</h2>
       <ol class="path">
         <li><b>Заявка</b><span>Оставьте её в форме или напишите во ВКонтакте. Достаточно пары слов о ситуации.</span></li>
-        <li><b>Время</b><span>Договоримся о дне и часе, как удобнее подключиться, тоже.</span></li>
+        <li class="path__free"><b>Бесплатная консультация, 30 минут</b><span>Договоримся о времени и познакомимся: расскажете, что беспокоит, задайте любые вопросы. Платить за эту встречу не нужно.</span></li>
         <li><b>Консультация, 1 час</b><span>Берём ваш запрос и конкретную ситуацию, смотрим на мысли, чувства и поступки в ней.</span></li>
         <li><b>Что дальше</b><span>Решаем вместе, нужна ли ещё встреча и о чём.</span></li>
       </ol>
